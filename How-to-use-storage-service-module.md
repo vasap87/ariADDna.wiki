@@ -7,7 +7,7 @@ Idea [here](https://github.com/StnetixDevTeam/ariADDna/wiki/Storage-Manager#sequ
 Module **common-utils** has package **com.stnetix.ariaddna.commonutils.DTO**. This package contains data transfer objects.
 
 ## Creating Entity objects
-In module **storage-service** in package **com.stnetix.ariaddna.persistence.entities** you have to create entity classes with JPA annotation
+You have to create entity classes with JPA annotation in module **storage-service** in package **com.stnetix.ariaddna.persistence.entities**.
 
 ## Creating Repository
 To persist entity in database used Spring Data CrudRepository interface. For one Entity you need to create one Repository in module storage-service in package **com.stnetix.ariaddna.persistence.repositories**.
