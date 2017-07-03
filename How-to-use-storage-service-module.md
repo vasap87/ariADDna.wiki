@@ -1,4 +1,4 @@
-# Persist enity via storage service
+# Persist entity via storage service
 A module on server has entities which need to be stored in database. Modules communicate each other by DTO object. See more [here](https://github.com/StnetixDevTeam/ariADDna/wiki/Storage-Manager#sequences-diagram). To implement this idea you need to edit several modules:
 * common-utils
 * storage-service
