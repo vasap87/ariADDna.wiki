@@ -10,7 +10,7 @@ Module **common-utils** has package **com.stnetix.ariaddna.commonutils.DTO**. Th
 You have to create entity classes with JPA annotation in module **storage-service** in package **com.stnetix.ariaddna.persistence.entities**.
 
 ## Creating Repository
-Spring Data CrudRepository interface use to persist entity in database. For one Entity you need to create one Repository in module storage-service in package **com.stnetix.ariaddna.persistence.repositories**.
+Spring Data CrudRepository interface help to persist entity in database. For one Entity you need to create one Repository in module storage-service in package **com.stnetix.ariaddna.persistence.repositories**.
 Repository will be an interface which extends CrudRepository interface. 
 For example KeyStorePasswordRepository:
 ```java
