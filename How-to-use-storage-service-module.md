@@ -35,10 +35,10 @@ public interface CertificateRepository extends CrudRepository<Certificate, Long>
 Implementation to this interfases Spring Boot generate, when @Bean creating.
 
 ## Creating Service
-Bussines layout do not use repository directly. For this task you need to create <YourEntity>Service interface and class.
+Bussines layout do not use repository directly. For this task you need to create <YourEntity>Service interface and class in package **com.stnetix.ariaddna.persistence.services**.
 
 ## Creating Transformers
-Transformers interface needs to transform EntityDTO object to Entity. Implementation of this interface was create in runtime via mapstruct framework. Example of CertificateTransformer:
+Transformers interface needs to transform EntityDTO object to Entity. You need to create interface of Transformer in package **com.stnetix.ariaddna.persistence.transformers**. Implementation of this interface was create in runtime via mapstruct framework. Example of CertificateTransformer:
 ```java
 @Mapper
 public interface CertificateTransformer {
@@ -49,7 +49,7 @@ public interface CertificateTransformer {
 See [more](http://www.baeldung.com/mapstruct).
 
 ## Adding bean definition
-Last step is adding to AppConfiguretion.class in package com.stnetix.ariaddna.persistence.utils your <YourEntity>Service class and Repository. 
+Last step is adding to AppConfiguretion.class in package **com.stnetix.ariaddna.persistence.utils** your <YourEntity>Service class and Repository. 
 To tall Spring which entities create.
 
 And finaly as practice shows you need to create testcases to each service.
