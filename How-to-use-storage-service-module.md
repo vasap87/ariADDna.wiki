@@ -1,5 +1,5 @@
 # Persist enity via storage service
-Any module on server side can have entity which need to be stored. Module communication as DTO object. See more [here](https://github.com/StnetixDevTeam/ariADDna/wiki/Storage-Manager#sequences-diagram). To implement this idea you need to edit several modules:
+A module on server has entities which need to be stored. Module communication as DTO object. See more [here](https://github.com/StnetixDevTeam/ariADDna/wiki/Storage-Manager#sequences-diagram). To implement this idea you need to edit several modules:
 * common-utils
 * storage-service
 
