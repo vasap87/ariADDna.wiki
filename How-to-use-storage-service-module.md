@@ -1,5 +1,5 @@
 # Persist entity via storage service
-Idea [here](https://github.com/StnetixDevTeam/ariADDna/wiki/Storage-Manager#sequences-diagram). To implement this idea you need to edit several modules:
+Idea [here](https://github.com/StnetixDevTeam/ariADDna/wiki/Storage-Manager#sequences-diagram). To implement this idea you have to edit several modules:
 * common-utils
 * storage-service
 
